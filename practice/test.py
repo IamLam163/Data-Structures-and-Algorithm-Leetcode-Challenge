@@ -1,4 +1,6 @@
 #!/usr/bin/python3
+import utils.transport
+import utils.session
 """Linear Search"""
 '''
 steps to solve a linear search:
